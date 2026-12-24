@@ -1,6 +1,6 @@
 # Third-party notices
 
-ShadowGS builds on [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting) and [RaDe-GS](https://github.com/HKUST-SAIL/RaDe-GS). The [Gaussian-Splatting License](LICENSE.md) limits use of the covered work and its derivatives to non-commercial research and evaluation. The following notices apply to the respective third-party components.
+ShadowGS builds on [3D Gaussian Splatting](https://github.com/graphdeco-inria/gaussian-splatting) and [RaDe-GS](https://github.com/HKUST-SAIL/RaDe-GS). The [Gaussian-Splatting License](submodules/diff-gaussian-rasterization_nor/LICENSE.md) limits use of the covered work and its derivatives to non-commercial research and evaluation. The following notices apply to the respective third-party components.
 
 ## Utilities
 
