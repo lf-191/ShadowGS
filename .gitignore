@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.so
+build/
+output/
+ShadowGS_NC/
+data/
+.venv/
+*.egg-info/
+dist/
